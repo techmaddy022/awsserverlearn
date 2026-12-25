@@ -1,1 +1,634 @@
-
+systemctl status nginx
+    2  sudo apt-get nginx
+    3  sudo apt-get update
+    4  sudo apt-get upgrade
+    5  sudo
+    6  sudo apt-get nginx
+    7  sudo apt-get install nginx
+    8  clear
+    9  systemctl status nginx
+   10  sudo systemcl stop nginx
+   11  sudo systemctl stop nginx
+   12  cd /var
+   13  ls
+   14  cd www ls
+   15  cd www
+   16  ls
+   17  cd html
+   18  ls
+   19  vim index.html
+   20  sudo vim index.htlm
+   21  sudo vim index.html
+   22  whoami
+   23  cat /etc /passwd
+   24  useradd -m techmaddy
+   25  sudo useradd -m techmaddy
+   26  sudo passwd techmaddy
+   27  su techmaddy
+   28  whoami
+   29  echo $SHELL
+   30  man useradd
+   31  sudo useradd prateek -s /bin/bash
+   32  sudo passwd prateek
+   33  su prateek
+   34  whoami
+   36  ls
+   37  cd home
+   38  ls
+   39  cd deveops
+   40  mkdir devops
+   41  ls
+   42  cd bin
+   43  cd /bin
+   44  ls
+   45  man useradd
+   46  cd ..
+   47  sudo useradd -m ap
+   48  su ap
+   49  passwd ap
+   50  sudo passwd ap
+   51  su ap
+   52  sudo adduser -s aarti
+   53  sudo passwd aarti
+   54  sudo useradd -s aarti
+   55  sudp useradd -s /bin/bash aarti
+   56  sudo useradd -m -s /bin/bash prateek
+   57  sudo useradd -m -s /bin/bash prateek  
+   58  sudo useradd -m -s /bin/bash aarti
+   59  sudo passwd aarti
+   60  su aarti
+   61  sudo userdel aarti
+   62  cd .ssh
+   63  vim authorized_key
+   64  ls
+   65  .ssh$ ls
+   66  cd .ssh
+   67  ls
+   68  pwd
+   69  ssh-keygen
+   70  ls
+   71  cat id_ed25519
+   72  cat id_ed25519.pub
+   73  cd .ssh
+   74  ssh -i id_ed25519 ubuntu@13.236.90.43
+   75  scp -i linuxserverkey.pem  ubuntu@ec2-16-179-105-250.ap-southeast-2.compute.amazonaws.com
+   76  cat /home/ubuntu/test.txt
+   77  cat /home/ubuntu/test.text
+   78  scp -i linuxserverkey.pem ubuntu@16.179.105.250 
+   79  ls -l /home/ubuntu/
+   80  ls -l test.txt linuxserverkey.pem
+   81  scp -i linuxserverkey.pem  ubuntu@16.179.105.250 
+   82  scp -i linuxserverkey.pem test.txt ubuntu@16.179.105.25
+   83  ssh -i linuxserverkey.pem ubuntu@16.179.105.25
+   84  cd .ssh
+   85  ssh -i linuxserverkey.pem ubuntu@16.179.105.25
+   86  pwd
+   87  ls
+   88  cat local_server.txt
+   89  cd home
+   90  cat local_setver.txt]
+   91  cat local_server.txt
+   92  cd .ssh
+   93  ls
+   94  cat id_ed25519
+   95  cat id_ed25519.pub
+   96  ssh -i id_ed25519 ubuntu@3.106.190.37
+   97  clear
+   98  whoami
+   99  ls
+  100  ls -l
+  101  sudo /etc/passwd
+  102  cat /etc/passwd
+  103  cat /etc/groups
+  104  cat /etc/group
+  105  clear
+  106  cat /etc/passwd
+  107  cat /etc/group
+  108  sudo groupadd devops
+  109  cat /etc/group
+  110  sudo gpasswd -M tappu,bhide
+  111  sudo gpasswd -M tappu,bhide devops
+  112  sudo gpasswd -M techmaddy devops
+  113  cat /etc/group
+  114  sudo useradd -m babita
+  115  sudo passwd babita
+  116  sudo groupdd -m tester
+  117  sudo groupadd -m tester
+  118  sudo groupadd tester
+  119  sudo usermod -aG devops babita
+  120  cat /etc/group
+  121  ls -l
+  122  man gpasswd
+  123  chmod 400 local_server.txt
+  124  ls -l
+  125  touch allowed.txt
+  126  ls -l
+  127  vim local_server.txt
+  128  ls -l
+  129  chmod 477 allowed.txt
+  130  chmod 666 allowed.txt
+  131  ls -l
+  132  chmod 344 allowed.txt
+  133  ls -l
+  134  chmod 233 allowed.txt
+  135  ls -l
+  136  sudo chown techmaddy allowed.txt
+  137  ls -l
+  138  sudo chgrp techmaddy allowed.txt
+  139  ls -l
+  140  cd logs
+  141  cd log
+  142  clear
+  143  mkdir logs
+  144  cd logs
+  145  ls
+  146  cd ..
+  147  ls
+  148  cd /var
+  149  ls
+  150  cd logs
+  151  cd log
+  152  ls
+  153  cat nginx
+  154  cd nginx
+  155  ls
+  156  cat access.log
+  157  cd ..
+  158  cd
+  159  clear
+  160  vim app.log
+  161  cat app.log
+  162  cd logs
+  163  ls
+  164  cd
+  165  cd log
+  166  cd logs
+  167  ls
+  168  clear
+  169  los
+  170  ls
+  171  cd /var
+  172  ls
+  173  cd log
+  174  ls
+  175  cd nginx
+  176  ls
+  177  cd
+  178  ls
+  179  cd logs
+  180  cd
+  181  rm app.log
+  182  cd logs/
+  183  vim app.log
+  184  ls
+  185  cat app.log
+  186  grep -i "authentication failure"
+  187  grep -i "authentication failure" app.log
+  188  cd logs
+  189  grep -i "authentication failure" app.log
+  190  grep -i "connection" app.log
+  191  grep -i "authentication failure" app.log | tail -n 5
+  192  clear
+  193  awk '{print}' app.log
+  194  awk '/authentication failure {print}' app.log
+  195  awk '/authentication failure/ {print}' app.log
+  196  cd logs
+  197  ls
+  198  grep -i 'authentication failure" | head -n 5 app.log
+  199  cd logs
+  200  grep -i 
+  201  man grep
+  202  grep -n "ERROR" app.log
+  203  grep -n "authentication failure" app.log
+  204  awk '/authentication failure/ {print $1
+  205  q
+  206  cd logs
+  207  awk '/authentication failure/ {print $1,$2,$3}' app.log
+  208  awk '/authentication failure/ {print $1,$2,$3}' app.log | head -n 5
+  209  awk '$1=="Jul" && $2>=11 && $2<=28 && /authentication failure/i' app.log
+  210  awk '/authentication failure / { if($1=="JULY" && $2=="AUG") print $12,$13,$14}' app.log
+  211  awk '/authentication failure / { if($1=="JULY") && ($2=="AUG")) print $12,$13,$14}' app.log
+  212  awk '/authentication failure/ && ($1=="Jul" || $1=="Aug") {print $12,$13,$14}' app.log
+  213  awk '/authentication failure/ ($1=="Jul" || $1=="Aug") {print $12,$13,$14}' app.log
+  214  awk '/authentication failure/ && ($1=="Jul" || $1=="Aug") {print $12,$13,$14}' app.log > auth_failure_ips.txt
+  215  ls
+  216  cd logs
+  217  awk '/authentication failure/ && (($1=="Jul" && $2>=11) || ($1=="Aug" && $2<=28)) {print $12,$13,$14}' app.log
+  218  clear
+  219  cat auth_ips.txt
+  220  ls
+  221  sed  "s/user/usernameauth_failure_ips.txt 
+  222  clear
+  223  cd logs
+  224  clear
+  225  cd logs
+  226  se "s/user/username" auth_failure_ips.txt
+  227  clear
+  228  cd logs
+  229  ls
+  230  sed "s/rhost/IP"g auth_failure.txt
+  231  sed 
+  232  sed "s/user/username/g" auth_failure_ips.txt
+  233  sed "s/rhost/IP/g" auth_failure_ips.txt
+  234  clear
+  235  cd logs
+  236  ls
+  237  sed "s/rhost/IP/g" auth_failure_ips.txt
+  238  man uniq
+  239  clear
+  240  cd logs
+  241  cd
+  242  find , -name app.log
+  243  find . -name app.log
+  244  cat logs/app.log
+  245  clear
+  246  ping 15.135.225.15 
+  247  clear
+  248  sudo apt traceroute
+  249  sudo apt-g traceroute
+  250  sudo apt-get traceroute
+  251  sudo apt install traceroute
+  252  traceroute 15.135.225.15 
+  253  traceroute google.com
+  254  dig kluerp.in
+  255  dig google.com
+  256  clar
+  257  clear
+  258  cd logs
+  259  ls
+  260  cat auth_failure_ips.txt
+  261  sed "s/rhost/ip/g" auth_failure_ips.txt | uniq
+  262  cd
+  263  cd /var
+  264  ls
+  265  cd log
+  266  ls
+  267  cd nginx
+  268  ls
+  269  cat access.log 
+  270  cd
+  271  clear
+  272  ifconfgig
+  273  sudo apt install net-tools
+  274  man ifconfig
+  275  curl -X POST https://example.com \
+  276  clear
+  277  lsblk
+  278  df -h
+  279  lsblk
+  280  sudo su
+  281  lsblk
+  282  df -h
+  283  lsblk
+  284  pvs
+  285  sudo su
+  286  su sudo
+  287  sudo su
+  288  ls
+  289  cd linuxserverkey.pem
+  290  cd  authorized_key
+  291  ssh-keygen
+  292  ls
+  293  cd .ssh
+  294  ls
+  295  cat id_ed25519.pub
+  296  ssh -i id_ed25519 ubuntu@id_ed25519
+  297  cd
+  298  ssh -i id_ed25519 ubuntu@ 16.178.83.57   
+  299  .ssh
+  300  cd .ssh
+  301  ssh -i linuxserverkey.pem ubuntu@ 16.178.83.57 
+  302  cd
+  303  ssh -i linuxserverkey.pem ubuntu@ 16.178.83.57
+  304  ssh -i linuxserverkey.pem ubuntu@16.178.83.57 
+  305  ls
+  306  lvm
+  307  su sudo
+  308  man 
+  309  ls
+  310  mkdir scripts
+  311  cd scripts
+  312  vim first.sh
+  313  cd scripts
+  314  vim first.sh
+  315  cd scripts
+  316  vim first.sh
+  317  ./first.sh
+  318  ls
+  319  vim new1.txt
+  320  vim new1.sh
+  321  ./new1.sh
+  322  vim new1.sh
+  323  ./new1.sh
+  324  chmod 764 new1.sh
+  325  ./new1.sh
+  326  ls
+  327  cd scripts
+  328  ls
+  329  cat first.sh
+  330  vim first.sh
+  331  ls -l
+  332  chmod 764 first.sh
+  333  ls -l
+  334  ./first.sh
+  335  vim first.sh
+  336  ls
+  337  ./first.sh
+  338  ls
+  339  cd scripts
+  340  ls
+  341  vim new1.txt
+  342  ./new1.txt
+  343  vim new1.sh
+  344  ./new1.sh prateek naitik vivek
+  345  vim new1.sh
+  346  vim user.sh
+  347  chmod 764 user.sh
+  348  ./user.sh
+  349  vim user.sh
+  350  ./user.sh
+  351  su techcyber
+  352  vim user.sh
+  353  sudo userdel techcyber
+  354  vim user.sh
+  355  ./user.sh
+  356  vim user.sh
+  357  ./user.sh
+  358  vim user.sh
+  359  ./user.sh
+  360  clear
+  361  cd scripts
+  362  vim creatuserfromargs.sh
+  363  chmod 764 createuserfromargs.sh
+  364  chmod 764 creatuserfromargs.sh
+  365  ./creatuserfromargs.sh
+  366  ./creatuserfromargs.sh amit 1234
+  367  vim user.sh
+  368  ./user.sh
+  369  wc user.sh
+  370  clear
+  371  vim installpackage.sh
+  372  clear
+  373  cd scripts
+  374  ls
+  375  vim first.sh
+  376  vim hello.sh
+  377  chmod 764 hello.sh
+  378  ./install_hello.sh enginx
+  379  ./install_hello.sh nginx
+  380  vim hello.sh
+  381  ./install_hello.sh nginx
+  382  vim hello.sh
+  383  ./hello.sh
+  384  ./hello.sh nginx
+  385  ./hello.sh docker.io
+  386  sudo systemctl docker
+  387  clear
+  388  vim check_if_user_exist.sh
+  389  cd scripts
+  390  ls
+  391  vim check_user_if_exists.sh
+  392  chmod 764  check_user_if_exists.sh
+  393  ./check_user_if_exists.sh
+  394  clear
+  395  cd scripts 
+  396  vim function.sh
+  397  chmod 764 function.sh
+  398  ./function.sh
+  399  vim function.sh
+  400  ./function.sh
+  401  clear
+  402  cd scripts
+  403  loops.sh
+  404  vim loop.sh
+  405  clear
+  406  cd scripts
+  407  vim loop.sh
+  408  chmod 764 loop.sh
+  409  ./loop.sh
+  410  vim function.sh
+  411  ./function.sh
+  412  clear
+  413  ls
+  414  cd ..
+  415  ls
+  416  mkdir backups
+  417  ls
+  418  cp -r scripts/backups/
+  419  man cp
+  420  cp -r scripts/ backups/
+  421  zip
+  422  cd scripts
+  423  ./hello.sh zip
+  424  man zip
+  425  ls
+  426  zip -r backup.zip scripts
+  427  cd
+  428  zip -r backup.zip scripts
+  429  ls
+  430  clear
+  431  zip -r /home/ubuntu/backups/backup1.zip scripts
+  432  cd backups
+  433  ls
+  434  cd
+  435  cd scripts
+  436  vim backup.sh
+  437  date
+  438  cd scripts
+  439  date
+  440  date '+%Y -%m - %d'
+  441  vim backup.sh
+  442  cd scripts
+  443  vim backup.sh
+  444  chmod 764 backup.sh
+  445  ./backup.sh
+  446  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backups
+  447  date +%Y-%m-%d-%h-%s
+  448  cd scripts
+  449  ls
+  450  vim backup.sh
+  451  cd ..
+  452  ls
+  453  cd scripts
+  454  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backups
+  455  vim backup.sh
+  456  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backups
+  457  vim backup.sh
+  458  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backups
+  459  cd backups/
+  460  cd ..
+  461  ls
+  462  cd ..
+  463  cd scripts
+  464  vim backup.sh
+  465  crontab -e
+  466  cd
+  467  backups
+  468  cd backups
+  469  watch ls
+  470  crontab -e
+  471  sudo systemctl stop cron
+  472  ls
+  473  cd ..
+  474  cd scripts
+  475  vim backup.sh
+  476  clear
+  477  scripts
+  478  cd scripts
+  479  ls
+  480  vim backup.sh
+  481  date '+%Y-%m-%d'
+  482  vim backup.sh
+  483  ./backup.sh /home/ubuntu/scripts home/ubuntu/backups
+  484  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backuos
+  485  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backups
+  486  vim backup.sh
+  487  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backups
+  488  chmod 764 backup.sh
+  489  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backups
+  490  cd ..
+  491  ls
+  492  cd backups
+  493  ls
+  494  aws configure
+  495  clear
+  496  aws configure
+  497  aws s3 ls
+  498  aws s3 sync backups/ s3:/tech-maddy-demo
+  499  aws s3 sync backups/ s3://tech-maddy-demo
+  500  aws s3 sync s3://tech-maddy-demo
+  501  cd scripts
+  502  vim backup.sh
+  503  ./backup.sh /home/ubuntu/scripts /home/ubuntu/backups
+  504  crontab -e
+  505  clear
+  506  cd backups
+  507  cd
+  508  aws config
+  509  aws configure
+  510  cd backups
+  511  curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+  512  unzip awscliv2.zip
+  513  sudo ./aws/install
+  514  ./aws/install -i /usr/local/aws-cli -b /usr/local/bin
+  515  sudo ./aws/install --bin-dir /usr/local/bin --install-dir /usr/local/aws-cli --update
+  516  aws --version
+  517  cd
+  518  aws configure
+  519  clear
+  520  git --version
+  521  cd scripts/
+  522  ls
+  523  rm prateek.txt
+  524  ls
+  525  git init
+  526  ls
+  527  ls -a
+  528  clear
+  529  cd scripts
+  530  git status
+  531  git add user.s
+  532  git add user.sh
+  533  git status
+  534  git commit -m "added user script" 
+  535  ls
+  536  rm user.sh
+  537  git status
+  538  git restore user.sh
+  539  ls
+  540  git init
+  541  clear
+  542  cd scripts
+  543  git config --global user.name "techmaddy022"
+  544  git config --global user.email "singhprateek829943@gmail.com"
+  545  git status
+  546  git add loop.sh
+  547  git status
+  548  clear
+  549  git log
+  550  clear
+  551  clear
+  552  cd scripts
+  553  git status
+  554  git add first.sh
+  555  git status
+  556  rm first.sh
+  557  git status
+  558  git restore first.sh
+  559  git status
+  560  ls
+  561  clear
+  562  cd scripts
+  563  git checkout master
+  564  git log --oneline
+  565  git merge dev
+  566  ls
+  567  clear
+  568  cd scripts
+  569  git remote -v
+  570  git remote add origin https://github.com/techmaddy022/safeline.git
+  571  git remote -v
+  572  git status
+  573  git remote set-url origin https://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github.com/techmaddy022/safeline.git
+  574  git push origin master
+  575  clear
+  576  cd scripts
+  577  ls
+  578  git status
+  579  git branch
+  580  git checkout -b dev
+  581  ls
+  582  git status
+  583  vim dev.txt
+  584  ls
+  585  git status
+  586  git add dev.txt
+  587  git commit -m "added dev text"
+  588  ls
+  589  git status
+  590  git checkout master
+  591  git status
+  592  ls
+  593  git log --oneline
+  594  git checkout dev
+  595  git log --oneline
+  596  clear
+  597  cd scripts
+  598  git status
+  599  git switch master
+  600  git log --oneline
+  601  git remote -v 
+  602  clear
+  603  history
+  604  ls
+  605  git pull origin master 
+  606  vim from_local.txt
+  607  git add from_local.txt
+  608  git commit -m "added local file"
+  609  branch
+  610  git branch
+  611  git push origin master
+  612  cd ..
+  613  ssh-keygen
+  614  cd .ssh
+  615  ls
+  616  cat  id_ed25519.pub
+  617  cd
+  618  mkdir github_repos
+  619  cd  github_repos
+  620  ls
+  621  git clone git@github.com:techmaddy022/awsserverlearn.git
+  622  ls
+  623  cd awsserverlearn 
+  624  ls
+  625  git status
+  626  vim README.md
+  627  git add README.md
+  628  git status
+  629  git commit -m "added README"
+  630  git push origin master
+  631  git checkout -b master
+  632  git status
+  633  git add README.md
+  634  git status
+  635  git push origin master
